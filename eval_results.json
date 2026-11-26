@@ -1,0 +1,23 @@
+{
+  "source": "https://media.roboflow.com/supervision/video-examples/people-walking.mp4",
+  "model": "yolov8n + ByteTrack (classes=[0], conf=0.5)",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "source_fps": 25.0,
+    "metadata_frames": 341
+  },
+  "processed_frames": 341,
+  "detections": 6912,
+  "unique_track_ids": 75,
+  "line_crossings": {
+    "in": 11,
+    "out": 7
+  },
+  "elapsed_seconds": 14.04,
+  "throughput_fps": 24.29,
+  "artifacts": [
+    "sample_heatmap.jpg"
+  ],
+  "evaluation_status": "runtime smoke test only; no ground truth, so count accuracy and ID-switch rate are not measured"
+}
