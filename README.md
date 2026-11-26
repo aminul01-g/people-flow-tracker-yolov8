@@ -70,6 +70,20 @@ Install dependencies in Colab:
 
 ---
 
+## Reproduce
+
+```bash
+git clone https://github.com/aminul01-g/people-flow-tracker-yolov8.git
+cd people-flow-tracker-yolov8
+pip install ultralytics opencv-python tqdm
+```
+
+Open `ObjectTracking.ipynb` (locally or in Colab), point it at a video, and run all cells. Committed outputs: `annotated_video_tracked.avi`, `heatmap_output.mp4`, `final_heatmap(1).jpg`.
+
+## Evaluation status
+
+Count accuracy and ID-switch rate are not measured in this notebook yet; results are qualitative. Evaluating against a labelled clip would be the most useful next step.
+
 ## 🚀 Optional Enhancements
 - Use trajectory lines for smoother movement trails
 - Save per-frame statistics (IN/OUT timeline)
