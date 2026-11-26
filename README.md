@@ -108,3 +108,7 @@ Add a sample frame here to show what the result looks like.
 4. Download final `.mp4` and `.jpg` files
 
 Happy Coding!
+
+## Evaluation
+
+Runtime benchmark and honest limitations are in [EVALUATION.md](EVALUATION.md).
