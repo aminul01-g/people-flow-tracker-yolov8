@@ -1,0 +1,252 @@
+{
+  "description": "Synthetic frame-by-frame track log with known crossings. Validates the counting logic only \u2014 it does not validate detection or tracking on real footage.",
+  "frame_height": 1080,
+  "top_y": 367,
+  "bottom_y": 614,
+  "frames": [
+    [
+      {
+        "track_id": 1,
+        "cy": 100
+      },
+      {
+        "track_id": 2,
+        "cy": 900
+      },
+      {
+        "track_id": 3,
+        "cy": 100
+      },
+      {
+        "track_id": 4,
+        "cy": 450
+      },
+      {
+        "track_id": 5,
+        "cy": 100
+      },
+      {
+        "track_id": 6,
+        "cy": 500
+      },
+      {
+        "track_id": 7,
+        "cy": 500
+      }
+    ],
+    [
+      {
+        "track_id": 1,
+        "cy": 200
+      },
+      {
+        "track_id": 2,
+        "cy": 800
+      },
+      {
+        "track_id": 3,
+        "cy": 200
+      },
+      {
+        "track_id": 4,
+        "cy": 500
+      },
+      {
+        "track_id": 5,
+        "cy": 200
+      },
+      {
+        "track_id": 6,
+        "cy": 550
+      },
+      {
+        "track_id": 7,
+        "cy": 450
+      }
+    ],
+    [
+      {
+        "track_id": 1,
+        "cy": 300
+      },
+      {
+        "track_id": 2,
+        "cy": 700
+      },
+      {
+        "track_id": 3,
+        "cy": 380
+      },
+      {
+        "track_id": 4,
+        "cy": 550
+      },
+      {
+        "track_id": 5,
+        "cy": 380
+      },
+      {
+        "track_id": 6,
+        "cy": 620
+      },
+      {
+        "track_id": 7,
+        "cy": 400
+      }
+    ],
+    [
+      {
+        "track_id": 1,
+        "cy": 380
+      },
+      {
+        "track_id": 2,
+        "cy": 600
+      },
+      {
+        "track_id": 3,
+        "cy": 450
+      },
+      {
+        "track_id": 4,
+        "cy": 500
+      },
+      {
+        "track_id": 5,
+        "cy": 450
+      },
+      {
+        "track_id": 6,
+        "cy": 700
+      },
+      {
+        "track_id": 7,
+        "cy": 350
+      }
+    ],
+    [
+      {
+        "track_id": 1,
+        "cy": 450
+      },
+      {
+        "track_id": 2,
+        "cy": 500
+      },
+      {
+        "track_id": 3,
+        "cy": 300
+      },
+      {
+        "track_id": 4,
+        "cy": 450
+      },
+      {
+        "track_id": 6,
+        "cy": 700
+      },
+      {
+        "track_id": 7,
+        "cy": 300
+      }
+    ],
+    [
+      {
+        "track_id": 1,
+        "cy": 450
+      },
+      {
+        "track_id": 2,
+        "cy": 400
+      },
+      {
+        "track_id": 3,
+        "cy": 200
+      },
+      {
+        "track_id": 4,
+        "cy": 450
+      },
+      {
+        "track_id": 6,
+        "cy": 700
+      },
+      {
+        "track_id": 7,
+        "cy": 300
+      }
+    ],
+    [
+      {
+        "track_id": 1,
+        "cy": 450
+      },
+      {
+        "track_id": 2,
+        "cy": 400
+      },
+      {
+        "track_id": 3,
+        "cy": 380
+      },
+      {
+        "track_id": 4,
+        "cy": 450
+      },
+      {
+        "track_id": 6,
+        "cy": 700
+      },
+      {
+        "track_id": 7,
+        "cy": 300
+      }
+    ],
+    [
+      {
+        "track_id": 1,
+        "cy": 450
+      },
+      {
+        "track_id": 2,
+        "cy": 400
+      },
+      {
+        "track_id": 3,
+        "cy": 450
+      },
+      {
+        "track_id": 4,
+        "cy": 450
+      },
+      {
+        "track_id": 5,
+        "cy": 150
+      },
+      {
+        "track_id": 6,
+        "cy": 700
+      },
+      {
+        "track_id": 7,
+        "cy": 300
+      }
+    ],
+    [
+      {
+        "track_id": 5,
+        "cy": 250
+      }
+    ],
+    [
+      {
+        "track_id": 5,
+        "cy": 380
+      }
+    ]
+  ],
+  "ground_truth": {
+    "in": 4,
+    "out": 1
+  }
+}

@@ -84,6 +84,30 @@ Open `ObjectTracking.ipynb` (locally or in Colab), point it at a video, and run 
 
 Count accuracy and ID-switch rate are not measured in this notebook yet; results are qualitative. Evaluating against a labelled clip would be the most useful next step.
 
+## Tested pipeline (new)
+
+The notebook logic is also available as a tested package, `people_flow/`
+(counting, heatmap, metrics, video pipeline, CLI). The original notebook
+is kept as-is; the package is the runnable, tested version of it.
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest tests/ -v          # 29 tests, all passing (2026-12-02)
+python -m people_flow.cli --synthetic-eval   # synthetic ground-truth eval
+python -m people_flow.cli --sample --output-dir out/  # run on the sample clip
+```
+
+**Measured 2026-12-02:** 29 pytest tests pass. Synthetic ground-truth
+evaluation (a 10-frame track log with known crossings, IN = 4, OUT = 1):
+predicted 4 IN / 1 OUT — exact match, total absolute error 0. The new
+package was also run end to end on the sample clip: 341 frames, 6,912
+detections, 75 track IDs, 6 IN / 8 OUT crossings, 4.19 fps on the
+machine used (throughput is hardware-dependent). That validates the
+counting logic only; count accuracy and ID-switch rate on real footage
+are still unmeasured, because no labelled video exists. Full details,
+including what the fixture does and does not prove, are in
+[EVALUATION.md](EVALUATION.md).
+
 ## 🚀 Optional Enhancements
 - Use trajectory lines for smoother movement trails
 - Save per-frame statistics (IN/OUT timeline)

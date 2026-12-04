@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.pt
+*.onnx
+sample_people_walking.mp4
+people-walking.mp4
+out/
+venv/
+.venv/
